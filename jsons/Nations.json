@@ -1,8 +1,8 @@
 [
     {
-		"name": "Adelle Corp",
-		"leaderName": "Kane",
-		"preferredVictoryType": "Domination",
+		"name": "America",
+		"leaderName": "Franklin D Roosevelt",
+		"preferredVictoryType": "Diplomatic",
 
 		"startIntroPart1": "Sample text.",
 		"startIntroPart2": "Sample text.",
@@ -13,15 +13,15 @@
 		"tradeRequest": "I am not always this generous, but we hope you take this rare opportunity we give you.",
 		"outerColor": [0,0,0],
 		"innerColor": [142,22,0],
-		"uniqueName": "Word of Nod",
+		"uniqueName": "Heart of the West",
 		"uniques": ["[+30]% Strength <vs [City-States]>", "[+2] Movement <for [Armored] units>"],
-		"cities": ["Ketilsstaoir","Frooaross","Hraun","Geirhildarvatn","Dumbshaf","Leioolfsstaoir","Hraunsass","Mosfell","Geirmundarstaoir","Holmgaror","Selaeyrr",
+		"cities": ["Washington","New York","Hraun","Geirhildarvatn","Dumbshaf","Leioolfsstaoir","Hraunsass","Mosfell","Geirmundarstaoir","Holmgaror","Selaeyrr",
 "Horga","Fellshverfi","Kalfborgara","Reykir inir efri","Bolstaor","Beruvikrhraun","Berghylr","Rauosgil"]
 	},
 
 	{
-		"name": "The New Movement",
-		"leaderName": "Anton Slavik",
+		"name": "Armenia",
+		"leaderName": "Tigranes II",
 		"preferredVictoryType": "Domination",
 
 		"startIntroPart1": "Sample text.",
@@ -33,9 +33,24 @@
 		"tradeRequest": "I would be grateful if you agreed on the following proposal.",
 		"outerColor": [139,0,0],
 		"innerColor": [0,0,0],
-		"uniqueName": "Purification",
+		"uniqueName": "Crossroad of Empire",
 		"uniques": ["No damage penalty for wounded units <for [non-air] units>"],
 		"cities": ["Ketilsstaoir","Frooaross","Hraun","Geirhildarvatn","Dumbshaf","Leioolfsstaoir","Hraunsass","Mosfell","Geirmundarstaoir","Holmgaror","Selaeyrr",
 "Horga","Fellshverfi","Kalfborgara","Reykir inir efri","Bolstaor","Beruvikrhraun","Berghylr","Rauosgil"]
-	}
+	}, 
+
+	{
+		"name": "Georgia", 
+		"leaderName": "Pharnavaz", 
+
+		"uniqueName": "Great Caucasian Wall", 
+		"cities": ["Tbilisi", "Kutaisi", "Batumi"]
+	}, 
+
+	{
+		"name": "Rome", 
+		"leaderName": "Augustus", 
+
+		"uniqueName": "Pax Romana", 
+		"cities": ["Rome", "Antium"]
 ]
