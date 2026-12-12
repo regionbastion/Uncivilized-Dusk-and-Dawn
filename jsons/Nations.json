@@ -48,9 +48,33 @@
 	}, 
 
 	{
+		"name": "Mali", 
+		"leaderName": "Mansa Musa", 
+
+		"uniqueName": "Trans-Saharan Network", 
+		"cities": ["Niani", "Timbuktu"]
+	}, 
+	
+	{
 		"name": "Rome", 
 		"leaderName": "Augustus", 
 
 		"uniqueName": "Pax Romana", 
 		"cities": ["Rome", "Antium"]
+	},
+
+	{
+		"name": "Timurid", 
+		"leaderName": "Timur", 
+
+		"uniqueName": "Prince of Destruction"
+		"cities": ["Samarkand"]
+	}, 
+
+	{
+		"name": "Zimbabwe", 
+		
+		"uniqueName": "House of Stones"
+		"cities": ["Great Zimbabwe"]
+	}
 ]
